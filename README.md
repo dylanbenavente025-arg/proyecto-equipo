@@ -5,4 +5,3 @@ Un simple gestor de tareas hecho en equipo.
 - [Tu Nombre]
 ## Cómo usar
 1. ...
-"Texto de prueba para borrar"
